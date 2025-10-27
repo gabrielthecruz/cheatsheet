@@ -1,4 +1,20 @@
 const rawContent = `
+# EMACS
+## Dired Commands
+bookmark-set  -> set bookmark on folder
+bookmark-jump -> jump to saved bookmark
+
+## Shortcuts
+C-x h  -> select all
+C-s    -> incremental search
+C-/    -> undo
+C-_    -> undo
+C-x u  -> undo
+F3     -> start macro
+F4     -> stop / play macro
+M-0 F4 -> play macro until fails
+C-k    -> kill line
+
 # TMUX
 ## Shortcuts
 C-b o       -> change panel focus
